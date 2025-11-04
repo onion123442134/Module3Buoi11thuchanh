@@ -8,7 +8,7 @@
 <p>
     <a href="/customers">Back to Customer list</a>
 </p>
-<êform method="post">
+<form method="post">
     <h3>Are you sure?</h3>
     <fieldset>
         <legend>Customer information</legend>
@@ -31,6 +31,6 @@
             </tr>
         </table>
     </fieldset>
-    </êform>
+    </form>
 </body>
 </html>
